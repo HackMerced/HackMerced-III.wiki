@@ -22,6 +22,11 @@ NODE_ENV=development
 
 Then run the following commands in your terminal emulator:
 
+
+```
+yarn
+```
+
 ```
 yarn setup
 ```
@@ -49,4 +54,3 @@ Then run the following commands in two different windows:
 yarn api
 yarn start
 ```
-
