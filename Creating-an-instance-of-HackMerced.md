@@ -15,7 +15,7 @@ To run HackMerced, you need to install the following programs:
 Navigate to the `./Tomoe` directory and create a file called `.env`.  You should populate this file with the following content:
 
 ```
-PORT=4925
+PORT=1738
 DB_URI=http://root:@127.0.0.1:8529
 NODE_ENV=development
 ```
