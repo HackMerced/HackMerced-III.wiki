@@ -1,0 +1,52 @@
+# Creating a single instance of HackMerced
+**_This document was created for running HackMerced 2017 Fall's website locally - please update this documentation when HackMerced upgrades!_**
+
+The following steps are a tutorial to have HackMerced running on your computer.
+
+## Prerequisites
+To run HackMerced, you need to install the following programs:
+
+* [Node.js](https://nodejs.org/en/download/)
+* [ArangoDB](https://www.arangodb.com/download-major/)
+* [Yarn](https://yarnpkg.com/en/)
+
+## Setting up the environment
+### Tomoe
+Navigate to the `./Tomoe` directory and create a file called `.env`.  You should populate this file with the following content:
+
+```
+PORT=4925
+DB_URI=http://root:@127.0.0.1:8529
+NODE_ENV=development
+```
+
+Then run the following commands in your terminal emulator:
+
+```
+yarn setup
+```
+
+Once you have completed running the installer enter the following to start the server:
+
+```
+yarn api
+```
+
+### HackMerced 2017F Website
+Navigate to the `./HackMerced/2017F` directory and create a file called `.env`.  You should populate this file with the following content:
+
+```
+COOKIE_SECRET={make a random string that is 32+ characters long}
+NODE_ENV=production
+TOMOE_URI=http://localhost:1738
+FILESTACK_API_KEY={ask an admin for this}
+```
+
+
+Then run the following commands in two different windows:
+
+```
+yarn api
+yarn start
+```
+
