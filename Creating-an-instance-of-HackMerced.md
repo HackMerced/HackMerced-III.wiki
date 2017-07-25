@@ -51,6 +51,6 @@ FILESTACK_API_KEY={ask an admin for this}
 Then run the following commands in two different windows:
 
 ```
-yarn api
+yarn api (This should already be running for Tomoe. No need to run this command again)
 yarn start
 ```
