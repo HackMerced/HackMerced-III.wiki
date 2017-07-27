@@ -65,7 +65,7 @@ yarn
 Then run the following commands in two different windows:
 
 ```
-yarn api (This should already be running for Tomoe. No need to run this command again)
+yarn api
 yarn start
 ```
 
