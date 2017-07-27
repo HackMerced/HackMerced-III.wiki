@@ -11,7 +11,8 @@ To run HackMerced, you need to install the following programs:
 * [ArangoDB](https://www.arangodb.com/download-major/)
 * [Yarn](https://yarnpkg.com/en/)
 
-## Cloning
+## From Github to Desktop
+To get the code onto your computer, do the following.
 ```
 git clone https://github.com/HackMerced/HackMerced.git
 ```
