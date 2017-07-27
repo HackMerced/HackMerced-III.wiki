@@ -68,3 +68,6 @@ Then run the following commands in two different windows:
 yarn api (This should already be running for Tomoe. No need to run this command again)
 yarn start
 ```
+
+## Video Reference
+[Link](https://asciinema.org/a/uVauhDR6TS0YTZiMscRdG5OlU)
