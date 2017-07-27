@@ -54,6 +54,13 @@ TOMOE_URI=http://localhost:1738
 FILESTACK_API_KEY={ask an admin for this}
 ```
 
+Then run the following commands in your terminal emulator:
+
+
+```
+yarn
+```
+
 
 Then run the following commands in two different windows:
 
