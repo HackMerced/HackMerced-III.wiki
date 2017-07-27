@@ -6,7 +6,7 @@ The following steps are a tutorial to have HackMerced running on your computer.
 ## Prerequisites
 To run HackMerced, you need to install the following programs:
 
-* [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git/)
+* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git/)
 * [Node.js](https://nodejs.org/en/download/)
 * [ArangoDB](https://www.arangodb.com/download-major/)
 * [Yarn](https://yarnpkg.com/en/)
